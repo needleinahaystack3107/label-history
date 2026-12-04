@@ -11,3 +11,4 @@ One line per day the data changed, written by `.github/workflows/daily.yml`.
 - 2026-11-11: 110 labels, 115 versions, 0 changed sections
 - 2026-11-13: 110 labels, 116 versions, 0 changed sections
 - 2026-11-18: 110 labels, 117 versions, 0 changed sections
+- 2026-12-04: 111 labels, 118 versions, 0 changed sections
